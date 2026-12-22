@@ -35,7 +35,7 @@ min.cells = 3
 min.features = 200
 nFeature_RNA > 200
 nFeature_RNA < 6000
-percent.mt < 15
+percent.mt < 10
 ```
 
 ## Dimensional reduction and clustering parameters
@@ -63,3 +63,6 @@ For human data, mitochondrial genes usually start with MT-.
 
 For mouse data, mitochondrial genes usually start with mt-.
 
+## Revision notes
+
+- `revision_1`: tightened the mitochondrial filtering threshold from `percent.mt < 15` to `percent.mt < 10` to reduce mitochondrial contamination.
