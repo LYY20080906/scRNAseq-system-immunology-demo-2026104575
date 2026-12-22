@@ -31,9 +31,12 @@ filtered_feature_bc_matrix/
 raw_feature_bc_matrix/
 
 # Large data folders
-data/raw/
+# 保留目录占位文件 .gitkeep，仅忽略其中的实际数据
+data/raw/*
+!data/raw/.gitkeep
 data/processed/
-results/objects/
+results/objects/*
+!results/objects/.gitkeep
 
 # Temporary files
 results/tmp/
